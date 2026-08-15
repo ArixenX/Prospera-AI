@@ -1,7 +1,7 @@
 # Prospera AI - Simple & Smart Wealth Assistant 🚀
 > Developed by Aritra Mondal for IDBI Innovate Hackathon '26 (Track 1: Digital Wealth Management System)
 
-Prospera AI is a smart personal finance tool that helps bank customers plan their future wealth. It takes your income, monthly expenses, current savings, and financial goals to create a customized, step-by-step savings plan. 
+Prospera AI is a smart personal finance tool that helps bank customers as well as normal users plan their future wealth. It takes your income, monthly expenses, current savings, and financial goals to create a customized, step-by-step savings plan. 
 
 Unlike ordinary calculators that show fake graphs, Prospera AI tells you the honest truth about your savings and helps you fix any budget shortages.
 
